@@ -44,7 +44,7 @@ async function checkLivenessWithClarifai(imageBuffer) {
 
   const concepts = outputs[0]?.data?.concepts || [];
 
-  console.log(concepts);
+  //console.log(concepts);
 
   // 🔍 IMPORTANT: log once to see exact labels from Clarifai
   // console.dir(concepts, { depth: null });
